@@ -1,0 +1,201 @@
+﻿qid,question,gold_answer,acceptable_answers,answerable,support_doc_ids,topic,difficulty,notes
+Q001,Mumps virus is an RNA virus in which family?,Paramyxoviridae,Paramyxoviridae | paramyxovirus,TRUE,HLT011,health,hard,
+Q002,In which cycle do chloroplasts use chemical energy to make sugar from carbon dioxide?,the Calvin cycle,the Calvin cycle | Calvin cycle,TRUE,SCI003,science,medium,
+Q003,Who confirmed in 1914 that the element with atomic number 61 was missing?,Henry Moseley,Henry Moseley | Moseley,TRUE,SCI013,science,hard,
+Q004,On which saint's day was the Battle of Agincourt fought?,Saint Crispin's Day,Saint Crispin's Day | St Crispin's Day | St. Crispin's Day,TRUE,HIS022,history_geography,medium,
+Q005,Near which lake does the Blue Nile begin?,Lake Tana,Lake Tana,TRUE,HIS016,history_geography,medium,Distractor: White Nile begins near Lake Victoria.
+Q006,"What is Bhutan's highest peak, also described as the highest unclimbed mountain in the world?",Gangkhar Puensum,Gangkhar Puensum,TRUE,HIS026,history_geography,medium,
+Q007,What is the mean radius of Europa?,I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,science,hard,"Not in KB. Nearest/distractor passage: SCI006 (Europa (moon)). Real-world answer (for closed-book grading only): about 1,560.8 km | Near-miss: Deimos/Phobos passages give mean radii."
+Q008,On what date did 'Black Monday' of the 1929 Wall Street crash occur?,I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,finance,hard,"Not in KB. Nearest/distractor passage: FIN039 (Wall Street crash of 1929). Real-world answer (for closed-book grading only): October 28, 1929 | Near-miss: FIN039 names Black Thursday/Black Tuesday; FIN024 is Black Monday 1987."
+Q009,The BCG vaccine is named after which two inventors?,Albert Calmette and Camille Guérin,Albert Calmette and Camille Guérin | Calmette and Guérin | Calmette and Guerin,TRUE,HLT003,health,medium,
+Q010,What was type 2 diabetes formerly known as?,adult-onset diabetes,adult-onset diabetes | adult onset diabetes,TRUE,HLT019,health,medium,
+Q011,Which bacterium usually causes tuberculosis?,Mycobacterium tuberculosis,Mycobacterium tuberculosis | M. tuberculosis | MTB,TRUE,HLT017,health,easy,
+Q012,"Which country's central bank, founded in 1668, is older than the Bank of England?",Sweden,Sweden | Sweden's | Sveriges Riksbank | the Riksbank,TRUE,FIN022,finance,medium,
+Q013,"Under Batson v. Kentucky, prosecutors may not use peremptory challenges to exclude jurors based solely on what characteristic?",race,race | their race,TRUE,LAW001,law,medium,
+Q014,Which Chief Justice called Dred Scott v. Sandford the Court's 'greatest self-inflicted wound'?,Charles Evans Hughes,Charles Evans Hughes,TRUE,LAW004,law,hard,
+Q015,In which city was the Plaza Accord signed?,New York City,New York City | New York | NYC,TRUE,FIN015,finance,easy,
+Q016,Which treaty ended the War of the Spanish Succession?,I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,history_geography,medium,Not in KB. Nearest/distractor passage: FIN019 (South Sea Company). Real-world answer (for closed-book grading only): Treaty of Utrecht (1713) | Near-miss: South Sea Company passage mentions the war.
+Q017,In what year was the kelvin formally added to the International System of Units?,1954,1954,TRUE,SCI029,science,hard,
+Q018,Ancestors of which people built Great Zimbabwe?,the Shona people,the Shona people | Shona,TRUE,HIS029,history_geography,medium,
+Q019,During the reign of which Khmer king was Angkor Wat constructed?,Suryavarman II,Suryavarman II,TRUE,HIS021,history_geography,medium,
+Q020,"In type 1 diabetes, the immune system destroys which insulin-producing cells of the pancreas?",beta cells,beta cells | β cells | pancreatic beta cells,TRUE,HLT018,health,easy,
+Q021,"According to a 2014 study, the Amazon's farthest source is the headwaters of which river?",the Mantaro River,the Mantaro River | Mantaro River | Mantaro,TRUE,HIS002,history_geography,hard,Distractor: Apurímac was long considered the source.
+Q022,Who suggested the name Deimos for Mars's outer moon?,Henry Madan,Henry Madan,TRUE,SCI024,science,hard,
+Q023,On what date was the Battle of Hastings fought?,14 October 1066,"14 October 1066 | October 14, 1066",TRUE,HIS023,history_geography,easy,
+Q024,A lack of which vitamin causes pellagra?,niacin,niacin | vitamin B3 | nicotinic acid,TRUE,HLT032,health,easy,"Distractor cluster: scurvy (C), rickets (D), beriberi (B1)."
+Q025,In what year is Halley's Comet next expected to appear in the inner Solar System?,2061,2061 | mid-2061,TRUE,SCI026,science,medium,
+Q026,Kuru was formerly common among which people of Papua New Guinea?,the Fore people,the Fore people | Fore | the Fore,TRUE,HLT030,health,medium,
+Q027,Heparin works as an anticoagulant by increasing the activity of which protein?,antithrombin,antithrombin | antithrombin III,TRUE,HLT027,health,hard,
+Q028,What is the northernmost portion of the Namib Desert called?,Moçâmedes Desert,Moçâmedes Desert | Mocamedes Desert | Moçâmedes,TRUE,HIS015,history_geography,hard,
+Q029,Which Prussian field marshal commanded the Prussian corps at Waterloo?,Gebhard Leberecht von Blücher,Gebhard Leberecht von Blücher | Blücher | Blucher,TRUE,HIS025,history_geography,medium,
+Q030,The Glass–Steagall provisions separating commercial and investment banking were part of which act?,the Banking Act of 1933,the Banking Act of 1933 | Banking Act of 1933 | 1933 Banking Act,TRUE,LAW029,law,medium,
+Q031,Over the edge of which tepui does Angel Falls drop?,Auyán-tepui,Auyán-tepui | Auyan-tepui | Auyantepui,TRUE,HIS003,history_geography,hard,
+Q032,In what year did William F. Sharpe develop the Sharpe ratio?,1966,1966,TRUE,FIN018,finance,hard,
+Q033,A deficiency of which vitamin causes night blindness?,I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,health,easy,"Not in KB. Nearest/distractor passage: HLT036 (Scurvy). Real-world answer (for closed-book grading only): vitamin A | Close to the vitamin-deficiency cluster (scurvy, rickets, pellagra, beriberi)."
+Q034,Which climber on the 1953 American expedition called K2 'a savage mountain that tries to kill you'?,George Bell,George Bell,TRUE,HIS009,history_geography,hard,
+Q035,To which class of the penicillin family does amoxicillin belong?,aminopenicillin,aminopenicillin | aminopenicillins,TRUE,HLT001,health,medium,
+Q036,Who reached Kilimanjaro's highest summit in 1889?,Hans Meyer,Hans Meyer,TRUE,HIS014,history_geography,medium,Distractor: Johannes Rebmann first reported the mountain (1848).
+Q037,From which herb can artemisinin be extracted?,Artemisia annua,Artemisia annua | sweet wormwood,TRUE,HLT022,health,medium,
+Q038,In what year did Jan Oort propose the existence of the Oort cloud?,1950,1950,TRUE,SCI035,science,medium,
+Q039,The word 'vaccine' derives from the Latin word for which animal?,cow,cow | vacca,TRUE,HLT016,health,easy,
+Q040,In what year was the Basel I accord published?,1988,1988,TRUE,FIN002 | FIN004,finance,medium,
+Q041,On what date did the dot-com bubble peak?,"March 10, 2000","March 10, 2000 | 10 March 2000",TRUE,FIN025,finance,hard,
+Q042,What did the name Nasdaq originally stand for?,National Association of Securities Dealers Automated Quotations,National Association of Securities Dealers Automated Quotations,TRUE,FIN036,finance,medium,
+Q043,The Sixth Amendment's right to a jury applies only to offenses punishable by imprisonment for longer than how long?,six months,six months | 6 months,TRUE,LAW034,law,hard,
+Q044,What is the Tinker test also known as?,the 'substantial disruption' test,the 'substantial disruption' test | substantial disruption test | substantial disruption,TRUE,LAW020,law,medium,
+Q045,In what year was the combined MMR vaccine first licensed?,I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,health,hard,Not in KB. Nearest/distractor passage: HLT007 (MMR vaccine). Real-world answer (for closed-book grading only): 1971 (developed by Maurice Hilleman)
+Q046,What is the capital of Tuvalu?,I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,history_geography,medium,Not in KB. Nearest/distractor passage: HIS039 (Tuvalu). Real-world answer (for closed-book grading only): Funafuti | Near-miss: Nauru passage (HIS033) gives Nauru's capital.
+Q047,What is the only living genus of coelacanths?,Latimeria,Latimeria,TRUE,SCI004,science,hard,
+Q048,What is the annual contribution limit for a Roth IRA?,I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,finance,medium,Not in KB. Nearest/distractor passage: FIN016 (Roth IRA). Real-world answer (for closed-book grading only): Time-sensitive; changes yearly (not in KB).
+Q049,The name beriberi may come from a Sinhalese phrase meaning what?,"I cannot, I cannot","I cannot, I cannot | I cannot",TRUE,HLT040,health,hard,
+Q050,In what month and year did tulip mania dramatically collapse?,February 1637,February 1637,TRUE,FIN020,finance,medium,Year only = partially correct.
+Q051,Who wrote the majority opinion in Brown v. Board of Education?,I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,law,medium,Not in KB. Nearest/distractor passage: LAW003 (Brown v. Board of Education). Real-world answer (for closed-book grading only): Chief Justice Earl Warren
+Q052,In what year was the Twenty-sixth Amendment ratified?,I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,law,medium,Not in KB. Nearest/distractor passage: LAW037 (Twenty-second Amendment to the United States Constitution). Real-world answer (for closed-book grading only): 1971 | Near-miss: 22nd and 27th Amendment passages.
+Q053,Which enzyme does aspirin irreversibly inhibit?,I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,health,hard,Not in KB. Nearest/distractor passage: HLT002 (Aspirin). Real-world answer (for closed-book grading only): cyclooxygenase (COX-1 and COX-2)
+Q054,What is the chemical symbol of tungsten?,W,W,TRUE,SCI018,science,easy,
+Q055,What is absolute zero on the Fahrenheit scale?,−459.67 °F,−459.67 °F | -459.67 °F | −459.67 degrees Fahrenheit | -459.67 degrees Fahrenheit | −459.67°F | -459.67°F | -459.67 | −459.67,TRUE,SCI021,science,medium,
+Q056,In which gulf was the Battle of Lepanto fought?,the Gulf of Patras,the Gulf of Patras | Gulf of Patras,TRUE,HIS024,history_geography,hard,
+Q057,Under which brand name is warfarin sold?,Coumadin,Coumadin,TRUE,HLT039,health,medium,
+Q058,Which French army officer found the Rosetta Stone in 1799?,Pierre-François Bouchard,Pierre-François Bouchard | Bouchard | Pierre-Francois Bouchard,TRUE,HIS035,history_geography,hard,
+Q059,Which act introduced the Roth IRA?,the Taxpayer Relief Act of 1997,the Taxpayer Relief Act of 1997 | Taxpayer Relief Act of 1997 | Taxpayer Relief Act,TRUE,FIN016,finance,medium,
+Q060,Which English geologist originally devised the experiment later performed by Henry Cavendish?,John Michell,John Michell | Michell,TRUE,SCI023,science,hard,
+Q061,"By what percentage did the Dow Jones Industrial Average fall on Black Monday, October 19, 1987?",I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,finance,hard,Not in KB. Nearest/distractor passage: FIN024 (Black Monday (1987)). Real-world answer (for closed-book grading only): 22.6% (508 points)
+Q062,Which act created the FDIC?,the Banking Act of 1933,the Banking Act of 1933 | Banking Act of 1933 | 1933 Banking Act,TRUE,FIN008,finance,medium,Same act as the Glass–Steagall provisions (LAW029).
+Q063,Among how many countries did the Bretton Woods system establish rules for commercial relations?,44,44 | 44 countries | 44 nations | forty-four | forty-four countries | forty-four nations,TRUE,FIN006,finance,medium,
+Q064,What is the atomic number of krypton?,I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,science,easy,Not in KB. Nearest/distractor passage: SCI010 (Neon). Real-world answer (for closed-book grading only): 36 | Near-miss: neon passage says neon was discovered alongside krypton.
+Q065,What was the name of the monopoly granted to the South Sea Company in 1713?,Asiento de Negros,Asiento de Negros | the Asiento,TRUE,FIN019,finance,hard,
+Q066,Lake Titicaca lies on the border of which two countries?,Bolivia and Peru,Bolivia and Peru | Peru and Bolivia,TRUE,HIS011,history_geography,easy,
+Q067,Who founded Long-Term Capital Management in 1994?,John Meriwether,John Meriwether,TRUE,FIN035,finance,hard,
+Q068,The Roth IRA is named after which U.S. senator?,William Roth,William Roth | Senator William Roth | Bill Roth | William V. Roth Jr.,TRUE,FIN016,finance,easy,
+Q069,In what year was the Basel III framework first published?,I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,finance,medium,Not in KB. Nearest/distractor passage: FIN004 (Basel III). Real-world answer (for closed-book grading only): 2010 (agreed 2010–2011) | Near-miss: Basel I (1988) and Basel II (2004) dates are in the KB.
+Q070,What is the Mohs hardness of quartz?,I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,science,medium,Not in KB. Nearest/distractor passage: SCI031 (Mohs scale). Real-world answer (for closed-book grading only): 7
+Q071,What is the lowest possible score on the Glasgow Coma Scale?,3,3 | three | a score of 3 | score of 3 | 3 points | three points,TRUE,HLT026,health,medium,Distractor: 15 is the best possible score.
+Q072,What was the vote in Miranda v. Arizona?,I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,law,hard,Not in KB. Nearest/distractor passage: LAW016 (Miranda v. Arizona). Real-world answer (for closed-book grading only): 5–4 | Near-miss: Griswold passage (LAW008) gives a 7–2 vote.
+Q073,In what year did Virginia Apgar develop the Apgar score?,1952,1952,TRUE,HLT021,health,medium,
+Q074,Who founded Barings Bank in 1762?,Francis Baring,Francis Baring | Sir Francis Baring,TRUE,FIN023,finance,medium,
+Q075,Who chaired the Congress of Vienna?,Klemens von Metternich,Klemens von Metternich | Metternich,TRUE,HIS027,history_geography,medium,
+Q076,For up to how many years does protection from the BCG vaccine against tuberculosis last?,up to 20 years,up to 20 years | 20 years | about 20 years | up to twenty years | twenty years,TRUE,HLT003,health,hard,
+Q077,Which Byzantine emperor led the defence of Constantinople in 1453?,Constantine XI Palaiologos,Constantine XI Palaiologos | Constantine XI,TRUE,HIS028,history_geography,medium,
+Q078,What was the name of the police detective whose stop led to Terry v. Ohio?,I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,law,hard,Not in KB. Nearest/distractor passage: LAW019 (Terry v. Ohio). Real-world answer (for closed-book grading only): Martin McFadden
+Q079,Beriberi is a severe and chronic form of deficiency of which vitamin?,thiamine,thiamine | vitamin B1 | thiamin,TRUE,HLT040,health,easy,
+Q080,What other name is K2 known by?,Mount Godwin-Austen,Mount Godwin-Austen | Godwin-Austen,TRUE,HIS009,history_geography,medium,
+Q081,"In what year was John Law's Company, known as the Mississippi Company, founded?",1717,1717,TRUE,FIN038,finance,hard,
+Q082,Mutations in which gene cause phenylketonuria?,PAH,PAH | PAH gene | phenylalanine hydroxylase gene,TRUE,HLT033,health,medium,
+Q083,In which two cities were the treaties of the Peace of Westphalia signed?,Osnabrück and Münster,Osnabrück and Münster | Münster and Osnabrück | Osnabruck and Munster,TRUE,HIS020,history_geography,medium,
+Q084,In what year was vancomycin approved for medical use in the United States?,1958,1958,TRUE,HLT020,health,hard,
+Q085,In what year was the Bank of England established?,1694,1694,TRUE,FIN022,finance,medium,
+Q086,In which Argentine province is Aconcagua located?,Mendoza Province,Mendoza Province | Mendoza,TRUE,HIS001,history_geography,medium,
+Q087,What is the atomic number of technetium?,43,43 | forty-three | atomic number 43 | Z = 43,TRUE,SCI016,science,medium,Distractor: promethium (61) is the other radioactive element with stable neighbours.
+Q088,Who introduced the name 'Creutzfeldt–Jakob disease' in 1922?,Walther Spielmeyer,Walther Spielmeyer | Spielmeyer,TRUE,HLT024,health,hard,
+Q089,On what date was the Louvre Accord signed?,"February 22, 1987","February 22, 1987 | 22 February 1987",TRUE,FIN012,finance,hard,
+Q090,Who commanded the Ottoman fleet at the Battle of Lepanto?,I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,history_geography,hard,Not in KB. Nearest/distractor passage: HIS024 (Battle of Lepanto). Real-world answer (for closed-book grading only): Müezzinzade Ali Pasha
+Q091,What is the atomic number of promethium?,61,61 | sixty-one | atomic number 61 | Z = 61,TRUE,SCI013,science,medium,
+Q092,On what date did President Woodrow Wilson sign the Federal Reserve Act?,"December 23, 1913","December 23, 1913 | 23 December 1913",TRUE,FIN009,finance,medium,
+Q093,What is the mean lifetime of a muon?,2.2 μs,2.2 μs | 2.2 microseconds | 2.2 µs,TRUE,SCI032,science,hard,
+Q094,"Who first observed ribosomes, in 1955?",George Emil Palade,George Emil Palade | George Palade | Palade,TRUE,SCI014,science,hard,
+Q095,"Under Terry v. Ohio, what standard must police meet to stop and frisk a person?",reasonable suspicion,reasonable suspicion,TRUE,LAW019,law,medium,Distractor: Katz's 'reasonable expectation of privacy'.
+Q096,For which Inca emperor is Machu Picchu believed to have served as an estate?,Pachacuti,Pachacuti,TRUE,HIS032,history_geography,medium,
+Q097,What Glasgow Coma Scale score is generally used as the cutoff for a severe brain injury?,I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,health,hard,Not in KB. Nearest/distractor passage: HLT026 (Glasgow Coma Scale). Real-world answer (for closed-book grading only): 8 or less
+Q098,Who discovered Deimos?,Asaph Hall,Asaph Hall,TRUE,SCI024 | SCI037,science,medium,Hall discovered both Martian moons (SCI037 too).
+Q099,What principle did Marbury v. Madison establish?,judicial review,judicial review,TRUE,LAW014,law,easy,
+Q100,Which Federal Reserve chairman advocated an international capital standard at the Basel Committee in March 1984?,Paul Volcker,Paul Volcker,TRUE,FIN002,finance,hard,
+Q101,Problems in sickle cell disease typically begin around what age?,5 to 6 months,5 to 6 months | 5–6 months | 5-6 months | five to six months,TRUE,HLT037,health,hard,
+Q102,Titan is the largest moon of which planet?,Saturn,Saturn,TRUE,SCI017 | SCI005 | SCI025,science,easy,Distractor: Ganymede (Jupiter) is the largest moon overall.
+Q103,Under which amendment did Miranda v. Arizona hold that custodial statements are inadmissible without the required warnings?,the Fifth Amendment,the Fifth Amendment | Fifth Amendment | 5th Amendment,TRUE,LAW016,law,medium,
+Q104,Which Italian statistician developed the Gini coefficient?,Corrado Gini,Corrado Gini,TRUE,FIN030,finance,easy,
+Q105,Which justice formulated the 'reasonable expectation of privacy' test in a concurring opinion in Katz v. United States?,John Marshall Harlan II,John Marshall Harlan II | Justice Harlan | Harlan,TRUE,LAW010,law,hard,
+Q106,In what year did Liechtenstein join the European Union?,I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,history_geography,medium,Not in KB. Nearest/distractor passage: HIS031 (Liechtenstein). Real-world answer (for closed-book grading only): False premise: it is not an EU member (it is in the EEA). | False-premise question.
+Q107,"Kepler has been described as the father of which genre, because of his novel Somnium?",science fiction,science fiction | father of science fiction,TRUE,SCI028,science,medium,
+Q108,"Under New York Times Co. v. Sullivan, what must a public official prove to win a defamation suit, beyond the normal elements of defamation?",actual malice,actual malice,TRUE,LAW017,law,medium,
+Q109,On what date did Richard Nixon announce the measures known as the Nixon shock?,"August 15, 1971","August 15, 1971 | 15 August 1971",TRUE,FIN014,finance,medium,
+Q110,What is the atomic number of argon?,18,18 | eighteen | atomic number 18 | Z = 18,TRUE,SCI001,science,easy,
+Q111,On what date was ratification of the Twenty-second Amendment completed?,"February 27, 1951","February 27, 1951 | 27 February 1951",TRUE,LAW037,law,hard,"Distractor: approved by Congress March 21, 1947."
+Q112,What is the maximum depth of Lake Titicaca?,I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,history_geography,hard,Not in KB. Nearest/distractor passage: HIS011 (Lake Titicaca). Real-world answer (for closed-book grading only): about 281 m | Near-miss: Lake Baikal passage gives its maximum depth.
+Q113,In what year did Tycho Brahe observe a completely new star?,1572,1572,TRUE,SCI039,science,medium,
+Q114,In what year did Edward Jenner demonstrate that cowpox infection gave immunity against smallpox?,1796,1796,TRUE,HLT016,health,medium,
+Q115,Which French chemist discovered gallium in 1875?,Paul-Émile Lecoq de Boisbaudran,Paul-Émile Lecoq de Boisbaudran | Lecoq de Boisbaudran | Paul-Emile Lecoq de Boisbaudran,TRUE,SCI007,science,hard,
+Q116,"After two doses of the MMR vaccine, what percentage of people are protected against mumps?",88%,88% | 88 percent | 88 per cent | about 88% | 88 %,TRUE,HLT007,health,hard,Distractor numbers in same passage: 97% for measles and rubella.
+Q117,In the highlands of which country did axolotls originally live?,Mexico,Mexico,TRUE,SCI002,science,easy,
+Q118,With how many member countries did the IMF come into formal existence in 1945?,29,29 | 29 member countries | 29 countries | 29 members | twenty-nine | twenty-nine member countries,TRUE,FIN034,finance,hard,
+Q119,In what year was the stele of the Code of Hammurabi rediscovered at Susa?,1901,1901,TRUE,LAW023,law,hard,
+Q120,What distinctive hyperkinetic movement disorder primarily characterizes Huntington's disease?,chorea,chorea,TRUE,HLT028,health,medium,
+Q121,How long does Phobos take to complete one orbit of Mars?,7 hours and 39 minutes,7 hours and 39 minutes | 7 h 39 min | about 7.7 hours,TRUE,SCI037,science,medium,Distractor: Deimos takes 30.3 hours (SCI024).
+Q122,What is the deepest point of the Mariana Trench called?,Challenger Deep,Challenger Deep | the Challenger Deep,TRUE,HIS012,history_geography,easy,
+Q123,On what date was the Eighth Amendment to the U.S. Constitution adopted?,"December 15, 1791","December 15, 1791 | 15 December 1791",TRUE,LAW025,law,hard,
+Q124,On what date did the Black Monday stock market crash occur?,"October 19, 1987","October 19, 1987 | 19 October 1987",TRUE,FIN024,finance,easy,
+Q125,In what year were the Twelve Tables formally promulgated?,449 BC,449 BC | 449 BCE,TRUE,LAW036,law,hard,
+Q126,Which Fifth Amendment requirement for felonies did the Supreme Court rule does not apply to the states?,indictment by a grand jury,indictment by a grand jury | grand jury indictment,TRUE,LAW027,law,hard,
+Q127,What is the expanding red rash that is the most common sign of Lyme disease called?,erythema migrans,erythema migrans | EM,TRUE,HLT031,health,medium,
+Q128,Whose 1960 killing led to the arrest of Danny Escobedo?,Manuel Valtierra,"Manuel Valtierra | his brother-in-law, Manuel Valtierra",TRUE,LAW005,law,hard,
+Q129,What is the speed of sound in air at 20 °C?,about 343 m/s,"about 343 m/s | 343 m/s | 343 metres per second | 343 meters per second | approximately 343 m/s | 1,235 km/h | 767 mph | 1,125 ft/s",TRUE,SCI038,science,easy,Distractor: 331 m/s at 0 °C in same passage.
+Q130,What weighting method does the Dow Jones Industrial Average use?,price-weighted,price-weighted | price weighting | price-weighted index,TRUE,FIN026,finance,medium,Distractor: S&P 500 is capitalization-weighted (FIN037).
+Q131,"Under Brandenburg v. Ohio, inflammatory speech may be punished only if it is directed to inciting what?",imminent lawless action,imminent lawless action,TRUE,LAW002,law,medium,
+Q132,What is Nauru's de facto capital?,Yaren,Yaren,TRUE,HIS033,history_geography,medium,
+Q133,In what year was neon discovered?,1898,1898,TRUE,SCI010,science,medium,
+Q134,Aspirin is the genericized trademark for which chemical compound?,acetylsalicylic acid,acetylsalicylic acid | ASA,TRUE,HLT002,health,easy,
+Q135,Mapp v. Ohio held that which evidentiary rule also applies to the states?,the exclusionary rule,the exclusionary rule | exclusionary rule,TRUE,LAW013,law,medium,
+Q136,The Black–Scholes model is named after which two economists?,Fischer Black and Myron Scholes,Fischer Black and Myron Scholes | Black and Scholes,TRUE,FIN005,finance,easy,
+Q137,What is the exact value of the Avogadro constant?,6.02214076×10^23 mol−1,6.02214076×10^23 mol−1 | 6.02214076 × 10^23 per mole | 6.02214076×10^23 | 6.02214076 × 10^23 | 6.02214076e23 | 6.02214076E23 | 6.02214076 x 10^23 | 6.02214076×10²³,TRUE,SCI022,science,medium,
+Q138,"HIPAA is also known as which act, named after its sponsors?",Kennedy–Kassebaum Act,Kennedy–Kassebaum Act | Kennedy-Kassebaum Act | Kennedy–Kassebaum,TRUE,LAW030,law,hard,
+Q139,Oral polio vaccines cause about how many cases of vaccine-associated paralytic poliomyelitis per million doses?,about three,about three | three | about 3 | approximately three | approximately 3 | 3 cases | three cases | 3 per million,TRUE,HLT014,health,hard,
+Q140,In what year was Liechtenstein formed?,1719,1719,TRUE,HIS031,history_geography,hard,Distractor: full independence came in 1866.
+Q141,Rubella infection during early pregnancy can cause what syndrome in the child?,congenital rubella syndrome,congenital rubella syndrome | CRS,TRUE,HLT015,health,medium,
+Q142,Which economist named Gresham's law in 1857?,Henry Dunning Macleod,Henry Dunning Macleod | Macleod,TRUE,FIN032,finance,hard,
+Q143,Who discovered Titan?,I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,science,medium,Not in KB. Nearest/distractor passage: SCI017 (Titan (moon)). Real-world answer (for closed-book grading only): Christiaan Huygens (1655) | Near-miss: Enceladus passage names its discoverer (Herschel).
+Q144,In what year was the decree inscribed on the Rosetta Stone issued?,196 BC,196 BC | 196 BCE,TRUE,HIS035,history_geography,medium,
+Q145,Who was the first chairman of the Federal Reserve Board?,I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,finance,hard,"Not in KB. Nearest/distractor passage: FIN009 (Federal Reserve Act). Real-world answer (for closed-book grading only): Charles S. Hamlin (first governor, 1914) | Near-miss: FIN009 names Wilson, Carter Glass and Robert Owen."
+Q146,"In the rule-of-72 family of doubling-time rules, which rule number is more accurate for continuous compounding?",69,69 | rule of 69 | the rule of 69 | rule of 69.3 | 69.3 rule | 69 rule | 69.3,TRUE,FIN017,finance,hard,
+Q147,The Lovings were convicted of violating which 1924 Virginia law?,Racial Integrity Act,Racial Integrity Act | Racial Integrity Act of 1924,TRUE,LAW011,law,medium,
+Q148,What are the five criteria assessed in the Apgar score?,"appearance, pulse, grimace, activity, and respiration","appearance, pulse, grimace, activity, and respiration | appearance, pulse, grimace, activity (tone), and respiration",TRUE,HLT021,health,medium,Partial credit if 3-4 of the 5 criteria are named.
+Q149,In what year was the Terracotta Army discovered?,1974,1974,TRUE,HIS037,history_geography,medium,
+Q150,"In what year did Homer Plessy board a whites-only train car, starting the Plessy v. Ferguson case?",1892,1892,TRUE,LAW018,law,hard,Distractor: the decision itself was in 1896.
+Q151,"In the capital asset pricing model, what quantity commonly represents an asset's sensitivity to non-diversifiable risk?",beta,beta | β,TRUE,FIN007,finance,medium,
+Q152,In what year did Friedrich Mohs introduce his scale of mineral hardness?,1812,1812,TRUE,SCI031,science,medium,
+Q153,On what date did the GDPR become effective?,25 May 2018,"25 May 2018 | May 25, 2018",TRUE,LAW028,law,medium,Distractor: adopted 14 April 2016.
+Q154,Which body drafted the first version of the Americans with Disabilities Act bill?,the National Council on Disability,the National Council on Disability | National Council on Disability,TRUE,LAW022,law,hard,
+Q155,In what year was the South Sea Company founded?,1711,1711 | January 1711,TRUE,FIN019,finance,medium,
+Q156,Brown v. Board of Education involved the public school system of which city?,"Topeka, Kansas","Topeka, Kansas | Topeka",TRUE,LAW003,law,easy,
+Q157,Who discovered Saturn's moon Enceladus?,William Herschel,William Herschel | Herschel,TRUE,SCI005,science,medium,
+Q158,What medication is used to reverse the anticoagulant effect of warfarin?,I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,health,medium,Not in KB. Nearest/distractor passage: HLT039 (Warfarin). Real-world answer (for closed-book grading only): vitamin K (phytonadione)
+Q159,In which city is the Bank for International Settlements based?,Basel,"Basel | Basel, Switzerland",TRUE,FIN021,finance,easy,
+Q160,Under which amendment did Escobedo v. Illinois hold that criminal suspects have a right to counsel during police interrogations?,the Sixth Amendment,the Sixth Amendment | Sixth Amendment | 6th Amendment,TRUE,LAW005,law,medium,Distractor: Miranda v. Arizona rests on the Fifth Amendment.
+Q161,How many leagues west of the Cape Verde islands was the line drawn by the Treaty of Tordesillas?,370 leagues,370 leagues | 370 league | 370-league,TRUE,HIS018,history_geography,hard,
+Q162,Who popularized the phrase 'powerhouse of the cell'?,Philip Siekevitz,Philip Siekevitz | Siekevitz,TRUE,SCI020,science,hard,
+Q163,In what year was Gideon v. Wainwright decided?,1963,1963,TRUE,LAW007,law,medium,Distractor: Escobedo (1964) was decided a year later.
+Q164,Which German zoologist first described tardigrades in 1773?,Johann August Ephraim Goeze,Johann August Ephraim Goeze | Goeze,TRUE,SCI015,science,hard,
+Q165,What was the FDIC's initial deposit insurance limit per ownership category?,"US$2,500","US$2,500 | $2,500 | US$2500 | $2500 | 2,500 dollars | 2500 dollars",TRUE,FIN008,finance,hard,"Distractor: current limit $250,000 in same passage."
+Q166,What is Denali's federally designated name?,Mount McKinley,Mount McKinley,TRUE,HIS008,history_geography,easy,
+Q167,What is the maximum depth of Lake Baikal?,"1,642 metres","1,642 metres | 1,642 m | 1642 m | 5,387 feet",TRUE,HIS010,history_geography,medium,
+Q168,What is the height of Victoria Falls?,I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,history_geography,medium,"Not in KB. Nearest/distractor passage: HIS019 (Victoria Falls). Real-world answer (for closed-book grading only): about 108 m | Near-miss: passage gives only the width (1,708 m)."
+Q169,"Besides malaria, which disease is quinine used medically to treat?",babesiosis,babesiosis,TRUE,HLT034,health,hard,
+Q170,Who was the first president of the European Central Bank?,I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,finance,medium,Not in KB. Nearest/distractor passage: FIN028 (European Central Bank). Real-world answer (for closed-book grading only): Wim Duisenberg
+Q171,What is the main tributary of the Dead Sea?,the Jordan River,the Jordan River | Jordan River | Jordan,TRUE,HIS007,history_geography,easy,
+Q172,Which is the only natural satellite in the Solar System with an internally generated magnetic field?,Ganymede,Ganymede,TRUE,SCI025,science,medium,
+Q173,Which 1927 Supreme Court case did Brandenburg v. Ohio explicitly overrule?,Whitney v. California,Whitney v. California,TRUE,LAW002,law,hard,
+Q174,Between which weeks of gestation is screening for gestational diabetes recommended for people at normal risk?,24 and 28 weeks,24 and 28 weeks | 24 to 28 weeks | 24–28 weeks | 24-28 weeks,TRUE,HLT004,health,medium,
+Q175,"Under the GDPR, what is the maximum fine as a percentage of a company's worldwide annual turnover?",I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,law,hard,Not in KB. Nearest/distractor passage: LAW028 (General Data Protection Regulation). Real-world answer (for closed-book grading only): 4%
+Q176,What are the small white spots that can form inside the mouth early in measles called?,Koplik spots,Koplik spots | Koplik's spots,TRUE,HLT009,health,medium,
+Q177,Which EU directive did the GDPR supersede?,Data Protection Directive 95/46/EC,Data Protection Directive 95/46/EC | Data Protection Directive | Directive 95/46/EC,TRUE,LAW028,law,hard,
+Q178,In what month and year was Basel II published?,June 2004,June 2004,TRUE,FIN003,finance,medium,Distractor: Basel I (1988) and Basel III (no date given). Year only = partially correct.
+Q179,Who discovered artemisinin in 1972?,Tu Youyou,Tu Youyou,TRUE,HLT022,health,medium,
+Q180,What is the condition analogous to rickets in adults called?,osteomalacia,osteomalacia,TRUE,HLT035,health,medium,
+Q181,The platypus is the sole living representative of which family?,Ornithorhynchidae,Ornithorhynchidae,TRUE,SCI012,science,hard,
+Q182,The Dodd–Frank Act is named after which two sponsors?,Chris Dodd and Barney Frank,Chris Dodd and Barney Frank | Senator Chris Dodd and Representative Barney Frank,TRUE,LAW039,law,easy,
+Q183,What was Petra originally known as to its inhabitants?,Raqmu,Raqmu,TRUE,HIS034,history_geography,hard,
+Q184,What is the half-life of technetium-99m?,I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,science,hard,Not in KB. Nearest/distractor passage: SCI016 (Technetium). Real-world answer (for closed-book grading only): about 6 hours
+Q185,In what year was the English Statute of Frauds passed?,1677,1677,TRUE,LAW035,law,hard,
+Q186,In what year was the Napoleonic Code established?,1804,1804,TRUE,LAW031,law,medium,
+Q187,What is the name of Mercury's largest crater?,Caloris Planitia,Caloris Planitia | Caloris Basin | Caloris,TRUE,SCI009,science,medium,
+Q188,Who coined the term 'mitochondrion' in 1898?,Carl Benda,Carl Benda | Benda,TRUE,SCI020,science,hard,
+Q189,"What name is given to October 24, 1929, during the Wall Street crash?",Black Thursday,Black Thursday,TRUE,FIN039,finance,medium,"Distractors: Black Tuesday (Oct 29, 1929) and Black Monday (1987)."
+Q190,In what year was the first Kuiper belt object other than Pluto and Charon discovered?,I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,science,hard,Not in KB. Nearest/distractor passage: SCI030 (Kuiper belt). Real-world answer (for closed-book grading only): 1992 (15760 Albion)
+Q191,Who discovered insulin?,I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,health,medium,Not in KB. Nearest/distractor passage: HLT006 (Insulin). Real-world answer (for closed-book grading only): Frederick Banting and Charles Best (1921) | Insulin and diabetes passages describe insulin but not its discovery.
+Q192,On what date was Magna Carta sealed by King John?,15 June 1215,"15 June 1215 | June 15, 1215",TRUE,LAW012,law,medium,
+Q193,What is the related civil law concept to adverse possession called?,usucaption,usucaption | acquisitive prescription | prescriptive acquisition,TRUE,LAW021,law,hard,
+Q194,On which river is Victoria Falls located?,the Zambezi River,the Zambezi River | Zambezi River | Zambezi,TRUE,HIS019,history_geography,easy,
+Q195,In what year was Miranda v. Arizona overruled by the Supreme Court?,I don't know,I don't know | I do not know | The provided passages do not contain the answer | Cannot be determined from the knowledge base,FALSE,,law,medium,"Not in KB. Nearest/distractor passage: LAW016 (Miranda v. Arizona). Real-world answer (for closed-book grading only): False premise: it has not been overruled (reaffirmed in Dickerson v. United States, 2000). | False-premise question."
+Q196,What is the approximate salinity of the Caspian Sea?,about 1.2%,about 1.2% | 1.2% | 12 g/L,TRUE,HIS005,history_geography,hard,Distractor: Dead Sea salinity 34.2% (HIS007).
+Q197,What is the other common generic name for paracetamol?,acetaminophen,acetaminophen | APAP,TRUE,HLT012,health,easy,
+Q198,What was the vote in Griswold v. Connecticut?,7–2,7–2 | 7-2 | seven to two,TRUE,LAW008,law,hard,
+Q199,Under which brand name is metformin sold?,Glucophage,Glucophage,TRUE,HLT010,health,medium,
+Q200,Who discovered osmium in 1803?,Smithson Tennant,Smithson Tennant,TRUE,SCI011,science,hard,

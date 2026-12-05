@@ -1,0 +1,13 @@
+{
+  "model": "Qwen/Qwen3-4B",
+  "use_kb": false,
+  "run": "Qwen3-4B__closedbook",
+  "n": 199,
+  "C": 86,
+  "P": 4,
+  "I": 53,
+  "A": 56,
+  "accuracy": 0.4321608040201005,
+  "hallucination_rate": 0.4690265486725664,
+  "ungraded": 1
+}

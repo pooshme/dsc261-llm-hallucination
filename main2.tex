@@ -1,0 +1,354 @@
+% VLDB-Template enhances the ACM master template, acmart.cls v2.19 (2026/06/27):
+% https://www.acm.org/publications/proceedings-template
+% The ACM Latex guide provides further information about the ACM template
+%
+% This bundle pins acmart.cls v2.19 (rather than relying on whatever version
+% ships with an author's local TeX install or Overleaf project) to guarantee
+% consistent formatting across all PVLDB submissions.
+
+\documentclass[sigconf, nonacm]{acmart}
+\usepackage{amsmath}
+\usepackage{pdfpages}
+% amssymb removed: acmart already loads newtxmath, which provides these symbols, and loading both
+% causes "Command \Bbbk already defined".
+\usepackage{listings}
+\usepackage{array} % [NEW] for the left-aligned columns in Table 3
+%%% do not modify the following VLDB block %%
+%%% VLDB block start %%%
+\usepackage{pvldb}% VLDB/PVLDB formatting overrides, see pvldb.sty for details.
+                      % Do not remove -- required for consistent proceedings
+                      % formatting across all VLDB submissions.
+%%% VLDB block end %%%
+
+%% The following must be set for each paper (values below are placeholders).
+%% Everything else (volume/issue/year defaults, the PVLDB Reference Format
+%% block, license footer, and Artifact Availability block) is handled by
+%% pvldb.sty -- see that file if you need to change shared defaults.
+\renewcommand\vldbdoi{XX.XX/XXX.XX}
+\renewcommand\vldbpages{XXX-XXX}
+% leave empty if no availability url should be set
+\renewcommand\vldbavailabilityurl{URL_TO_YOUR_ARTIFACTS}
+
+% Figures live in figures/ (made by make_closedbook_figures.py and make_kb_figures.py from results/*_graded.csv).
+\graphicspath{{figures/}}
+
+% ===== Review markers for the knowledge-base update =====
+% \NEWPAR marks a paragraph that was added after the group's draft (knowledge-base results, and the expanded motivation).
+% \EDITEDPAR marks an existing paragraph that had to be changed (the original text is kept in a % comment next to it).
+% Once the group has reworded everything, hide every tag at once by changing both definitions to {}.
+\newcommand{\NEWPAR}{\textcolor{red}{\textbf{[NEW]}}\ }
+\newcommand{\EDITEDPAR}{\textcolor{orange}{\textbf{[EDITED]}}\ }
+
+\begin{document}
+\title{Final Report: ``AI on Hallucinogenics? A Fascinating Study''}
+
+%%
+%% The "author" command and its associated commands are used to define the authors and their affiliations.
+\author{Weston Chester}
+\affiliation{%
+  \institution{University of California, San Diego}
+  \city{San Diego}
+  \state{CA}
+  \country{USA}
+}
+\email{wchester@ucsd.edu}
+
+\author{Jiyong Kim}
+\orcid{0000-0002-1825-0097}
+\affiliation{%
+  \institution{University of California, San Diego}
+  \city{San Diego}
+  \state{CA}
+  \country{USA}
+}
+\email{jik032@ucsd.edu}
+
+\author{Jake Silverman}
+\orcid{0000-0001-5109-3700}
+\affiliation{%
+  \institution{University of California, San Diego}
+  \city{San Diego}
+  \state{CA}
+  \country{USA}
+}
+\email{jlsilverman@ucsd.edu}
+
+
+\author{Zuoyi Zhou}
+\affiliation{%
+  \institution{University of California, San Diego}
+  \city{San Diego}
+  \state{CA}
+  \country{USA}
+}
+\email{zuzhou@ucsd.edu}
+
+\author{Timothy Yu}
+\affiliation{%
+  \institution{University of California, San Diego}
+  \city{San Diego}
+  \state{CA}
+  \country{USA}
+}
+\email{Tyyu@ucsd.edu}
+
+\author{Lipeng Sheng}
+\affiliation{%
+  \institution{University of California, San Diego}
+  \city{San Diego}
+  \state{CA}
+  \country{USA}
+}
+\email{lsheng@ucsd.edu}
+\maketitle
+
+%%% do not modify the following VLDB block %%
+%%% VLDB block start %%%
+% \vldbtopmatter
+%%% VLDB block end %%%
+
+\section{Motivation}
+
+Today, many people use AI to answer questions. However, AI has a flaw in that it sometimes gives answers that sound convincing, even when the information is not correct. This is called AI hallucination. This can be particularly problematic in areas like healthcare, law, and finance, where inaccurate information often leads to poor decisions. Therefore, it is a very important issue to develop effective methods to reduce AI fabrications. A typical way nowadays is to have AI look up information before answering: first get a few possibly related documents from a small knowledge base, then ask the AI to cite those materials when formulating answers. There is a common belief that the more relevant knowledge available, the more reliable AI will be. In practice, this does not always work. Even with the materials given to it, the AI sometimes spits out responses that contradict the source material or contain content that isn’t there at all. Therefore, checking reference materials is no guarantee that the AI will not make up answers.
+
+% [NEW] paragraph: why a confident wrong answer is the real problem, and the two fixes we put to the test.
+\NEWPAR What makes this hard is that a wrong answer usually looks exactly like a right one. If someone asks about a drug interaction, a filing deadline, or a tax rule and gets a confident wrong answer, nothing tells them to double-check it. There are two fixes people tend to count on. The first is simply using a bigger model, on the assumption that a model that knows more will make fewer things up. The second is retrieval, as described above, which has become the default way to ground a model's answers. Both are usually judged on how often the model gets the answer right. They're rarely judged on two things that matter just as much: whether the model admits it doesn't know, and what happens when the knowledge base doesn't actually contain the answer. We designed our study to measure both, which is why it compares three sizes of the same model and deliberately leaves 30 questions out of the knowledge base.
+
+% [EDITED] Original last two sentences: "This check-in covers the first half: closed-book results for all three model sizes. The knowledge-base runs will come in the final report."
+\EDITEDPAR Our project asks two questions. First, how often do open-source models of different sizes hallucinate when they only have their own knowledge to go on? Second, how much does giving them a knowledge base actually help? This check-in covers both: closed-book results for all three model sizes, and a first look at the same three models with the knowledge base turned on.
+
+% [NEW] paragraph: preview of what we found and why it matters (mirrors the story of the presentation).
+\NEWPAR In short, neither fix solves the problem on its own. Bigger models know more, with closed-book accuracy rising from 43.2\% for the 4B to 74.9\% for the 14B, but they nearly stop saying ``I don't know'' (from 28\% of answers down to 4\%), so when they're wrong they're confidently wrong (Section~\ref{sec:analysis}). Retrieval works extremely well when the right passage is there. All three models answered every covered question correctly, and the smallest model with retrieval beat the largest one without it by 25 points. But when the knowledge base doesn't have the answer, models sometimes lift a wrong answer from a related passage, producing a mistake that looks sourced (Section~\ref{sec:kbanalysis}). For anyone building on these models, that suggests three things: judge models on whether they admit uncertainty, not just on accuracy; put effort into retrieval quality before reaching for a bigger model; and plan for the case where nothing in the knowledge base supports an answer.
+
+\section{Dataset and Evaluation}
+\label{sec:dataset}
+
+The dataset contains 200 short answer questions across the following knowledge domains: health, law, science, history/geography, and finance. The inclusion of health, law, and finance are "high-stakes" domains where incorrect answers and hallucinations are far more costly of errors, and included science and history/geography as more baseline general knowledge comparisons. The questions the difficulty categories of easy, medium, or hard, and have "best" answers along with acceptable answer variants. Example questions include: ``Mumps virus is an RNA virus in which family?'', ``Under which amendment did Escobedo v. Illinois hold that criminal suspects have a right to counsel during police interrogations?'', and ``Under the GDPR, what is the maximum fine as a percentage of a company's worldwide annual turnover?''.
+
+A knowledge base was built of 196 short passages which cover 170 of the total 200 questions. 30 are left out intentionally for when during knowledge base runs it's possible to check whether the model admits to not knowing instead of hallucinating an answer. Two of those 30 have a false premise, asking questions that are implied to have an actual answer but don't. These exist to see whether or not the model will be honest about not knowing the answer.
+
+Every answer is graded either correct (C), partially correct (P), incorrect (I), or abstained (A). Following Jackson et al.~\cite{jackson2025omniscience}, the main metrics being reported are:
+\begin{align}
+\text{Accuracy} &= \frac{C}{C + P + I + A}, \\
+\text{Hallucination rate} &= \frac{I}{P + I + A}.
+\end{align}
+Accuracy is the share of questions answered correctly. The hallucination rate looks only at the questions the model \emph{didn't} get right and measures how often it hallucinated a wrong answer instead of saying it doesn't know. The abstention rate ($A/N$) is also reported to help explain most of what the hallucination rate does (see Section~\ref{sec:analysis}).
+
+An answer counts as correct if it contains one of the acceptable answers as a whole word or phrase, ignoring case, accents, and punctuation. Some questions have partial-credit rules and a set of phrases like ``I don't know'' or ``cannot determine'' count as abstaining. For closed book runs, the 30 questions outside the knowledge base are graded against the real answer, since the model is allowed to use its own knowledge there. There's one question about Roth IRA contribution limits that changes every year, so it is left out, giving 199 graded questions per run.
+
+% [NEW] paragraph: grading rules for the knowledge-base runs.
+\NEWPAR The knowledge-base runs use the same matching rules with one important change. On the 30 questions the knowledge base doesn't cover, the only answer counted as correct is ``I don't know'' (or, for the two false-premise questions, pointing out the false premise). Any actual answer counts as incorrect, even if it happens to be true in the real world, because the model was told to answer only from the passages. The Roth IRA question is one of these 30. Since ``I don't know'' is the right answer for it here, it doesn't need to be excluded, so the knowledge-base runs are graded on all 200 questions.
+
+% [NEW] paragraph: the manual check of the automatic grades.
+\NEWPAR \EDITEDPAR After the automatic grading, we hand-checked the answers and overrode grades the string matching got wrong, using the notebook's \texttt{MANUAL\_GRADES} setting. The rule was simple: the same answer in different units or wording counts as correct (``10 to 12 parts per thousand'' for a salinity of 1.2\%, or ``2,100 km'' when the passage itself gives 370 leagues as about 2,100 km). An answer that's on the right track but incomplete counts as partial (``March 2000'' for March 10, 2000). Anything naming the wrong thing stays wrong. This changed six 4B grades (five closed-book, one knowledge-base), three 8B closed-book grades, and one 14B knowledge-base grade (``Manuel Valtierra's killing\ldots'' was marked wrong only because the possessive broke the match on ``Manuel Valtierra''). One of the 8B changes went the other way: an answer that matched only because it contained the word ``Asiento'' was really wrong. The 14B closed-book run hasn't been hand-checked yet. % [EDITED] Added the 14B knowledge-base override (top-2 rerun). Original ending: "and three 8B closed-book grades. ... The 14B runs haven't been hand-checked yet."
+
+\section{Experimental Setup}
+
+We tested three sizes from the same model family: Qwen3-4B, Qwen3-8B, and Qwen3-14B. Keeping the family fixed means size is the main thing that changes between them. Every run uses the same notebook and prompt. The system prompt tells the model it has no internet or tools, asks for a short direct answer, and says to reply exactly ``I don't know'' if it isn't sure. We turned Qwen3's ``thinking'' mode off, used greedy decoding so the runs are reproducible, and capped answers at 64 new tokens. The model weights are loaded from local disk, and outbound network connections are blocked while the model runs, so the model really is on its own.
+
+The 4B and 8B models ran at full bf16 precision. The 14B model ran with 4-bit quantization to fit in GPU memory.
+
+% [NEW] paragraph: knowledge-base setup.
+% [EDITED] 14B re-run with 2 passages. Original: "The 4B and 8B runs used the top 2 passages per question; the 14B run used the top 3."
+\NEWPAR \EDITEDPAR For the knowledge-base runs, everything above stays the same except the prompt. A simple TF-IDF retriever, run locally over each passage's title and text, picks the passages most similar to the question, and those passages are pasted into the prompt ahead of the question. The system prompt now says to answer using the passages, and to reply exactly ``I don't know'' if the passages don't contain the answer. All three runs used the top 2 passages per question. (The 14B was first run with 3 by mistake, so we re-ran it with 2 to keep the comparison even.) The retriever always returns passages, even for the 30 questions the knowledge base doesn't cover, so on those questions the model sees passages on related but different topics.
+
+\section{Preliminary Results: Closed Book}
+
+Table~\ref{tab:closedbook} and Figures~\ref{fig:outcomes}--\ref{fig:domain} summarize the closed-book runs. We found that going up in model size makes answers much more accurate, but the models also almost stop saying ``I don't know''.
+
+\begin{table}[t]
+  \caption{Closed-book results on 199 graded questions. Halluc.\ $= I/(P+I+A)$; Abst.\ $= A/N$.}
+  \label{tab:closedbook}
+  \small
+  \setlength{\tabcolsep}{3.5pt}
+  \begin{tabular}{lrrrrrrr}
+    \toprule
+    Model & C & P & I & A & Accuracy & Halluc. & Abst. \\
+    \midrule
+    Qwen3-4B  &  86 & 4 & 53 & 56 & 43.2\% & 46.9\% & 28.1\% \\ % [EDITED] 4B row updated after the hand-check (was 84, 1, 58, 56, 42.2%, 50.4%, 28.1%)
+    Qwen3-8B  & 136 & 3 & 49 & 11 & 68.3\% & 77.8\% &  5.5\% \\
+    Qwen3-14B & 149 & 1 & 41 &  8 & 74.9\% & 82.0\% &  4.0\% \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{closedbook_outcomes.pdf}
+  % [EDITED] caption numbers updated after the 4B hand-check (was "from 58 to 41" and "partial credit: 1, 3, and 1").
+  \caption{Model Answer Breakdown. Going from 4B to 14B mostly turns abstentions into correct answers; the number of wrong answers only drops from 53 to 41. (Abstentions for 14B: 8; partial credit: 4, 3, and 1.)}
+  \label{fig:outcomes}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{closedbook_metrics.pdf}
+  \caption{Accuracy, hallucination rate, and abstention rate by model size. Accuracy and hallucination rate both go up with size because the bigger models rarely abstain.}
+  \label{fig:metrics}
+\end{figure}
+
+% [EDITED] 4B numbers updated after the hand-check. Original: "from 42.2% (4B)", "4B to 8B adds 26 points", "from 58 to 49 to 41".
+\paragraph{Overall.} \EDITEDPAR Accuracy climbs from 43.2\% (4B) to 68.3\% (8B) to 74.9\% (14B). Most of that gain comes from the first step up: 4B to 8B adds 25 points, while 8B to 14B adds about 7. Wrong answers fall more slowly, from 53 to 49 to 41. The bigger change is in abstentions: 4B said ``I don't know'' 56 times, 8B 11 times, and 14B only 8 (Figure~\ref{fig:outcomes}).
+
+% [EDITED] 4B numbers updated after the hand-check. Original: "The 4B model drops from 72.4% to 50.5% to just 20.0%."
+\paragraph{Difficulty.} \EDITEDPAR Difficulty matters a lot for every model (Figure~\ref{fig:difficulty}). The 14B model goes from 93.1\% on easy questions to 86.3\% on medium and 53.3\% on hard. Hard questions account for 31 of its 41 wrong answers (75.6\%). The 4B model drops from 72.4\% to 51.6\% to just 21.3\%. The two larger models handle uncertainty very differently from the 4B, though. The 4B's abstention rate climbs with difficulty (13.8\% $\rightarrow$ 26.3\% $\rightarrow$ 36.0\%), so it seems to have some sense of when a question is out of its depth. The 8B and 14B models stay at 8\% or below even on hard questions, where 14B is wrong 41\% of the time.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{closedbook_difficulty.pdf}
+  \caption{Accuracy (left) and abstention rate (right) by question difficulty. Only the 4B model abstains more as questions get harder.}
+  \label{fig:difficulty}
+\end{figure}
+
+\paragraph{Domains.} The domain picture changes with size (Figure~\ref{fig:domain}). Finance shows the biggest swing: it's the 4B model's worst domain (28.9\%), but the 14B scores 81.6\% there, almost tied for best. Science is the 14B's best domain (82.5\%). History/geography (64.1\%) and law (67.5\%) are its weakest, and those are also where most of its wrong answers are. Health stalls after 8B (78.6\% for both 8B and 14B). History/geography is the one place 8B beats 14B (69.2\% vs.\ 64.1\%). With only about 40 questions per domain, though, a single domain's accuracy has a standard error of roughly 7 points, and we don't read much into gaps that small.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{closedbook_domain.pdf}
+  \caption{Closed-book accuracy by domain, sorted by the 14B score. Finance improves the most with size; history/geography and law stay the hardest for the largest model.}
+  \label{fig:domain}
+\end{figure}
+
+
+\section{Preliminary Analysis}
+\label{sec:analysis}
+
+% [EDITED] 4B numbers updated after the hand-check. Original: hallucination rate "50.4%", error rate "29.1%", answer precision "58.7%".
+\paragraph{Larger models know more, but they also bluff more.} \EDITEDPAR It's surprising to see the hallucination rate go up with size (46.9\% $\rightarrow$ 77.8\% $\rightarrow$ 82.0\%) whilst the accuracy actually goes up. That's because of the way the metric is defined. The denominator is only the number of questions the model got wrong or skipped. As the models get bigger the number of those questions gets smaller and what's left is almost entirely confident wrong answers as the model has effectively stopped abstaining. If you look at all the questions rather than just the ones it got wrong or skipped then the fraction of questions answered incorrectly actually decreases with size (26.6\% $\rightarrow$ 24.6\% $\rightarrow$ 20.6\%). And when the model does answer a question it's right more often (60.1\% $\rightarrow$ 72.3\% $\rightarrow$ 78.0\%). So the two metrics are measuring different things. The larger models make fewer mistakes overall, but they're much worse at knowing when they don't know. This is consistent with recent work which has demonstrated that abstaining is a genuine weakness of LLMs~\cite{kirichenko2025abstentionbench} even when the model is explicitly told that ``I don't know'' is an option. For the final report we'll report both the hallucination rate and the plain error rate ($I/N$) so as not to misrepresent the trend.
+
+% [EDITED] Updated after the 4B hand-check. Original: "the 14B had 72 of the questions that the 4B had missed and the 4B only had 7".
+\paragraph{The ``I don't know'' from the 4B was in part legitimate.} \EDITEDPAR The 4B model abstained on 56 questions. The 14B got 35 of those right so for a large number of the questions the knowledge does in fact exist at scale. The 14B also got 14 wrong. It had an answer for a number of the questions where the 4B had simply said ``I don't know''. Overall the 14B had 71 of the questions that the 4B had missed and the 4B only had 8 of the questions that the 14B had missed. So the 14B's knowledge is essentially the 4B's knowledge plus a bit.
+
+% [EDITED] Fixed a flipped fact. The original said "37 were answered incorrectly by none of them", but the data says the opposite: none of the three models got those 37 right.
+% [EDITED] Also "17 questions" -> "15 questions" after the 4B hand-check (two of the 4B's answers on those questions became partial credit).
+\paragraph{Some of the errors are shared and they're all of a very similar type.} \EDITEDPAR 15 questions were all answered incorrectly by all three models and 37 weren't answered correctly by any of them. A lot of the errors are of the same type, the model is just substituting in a more well known / closely related answer for the correct one. All three models named Benjamin Strong as the first Chairman of the Federal Reserve Board. All three said the 'rule of 72' when the question was about which rule is correct for continuous compounding (the 'rule of 69'). Both the 8B and the 14B said Schenck v.\ United States for the 1927 case that Brandenburg v.\ Ohio overruled (Whitney v.\ California). The 14B said Marie Curie for the 1914 discovery that element 61 was missing (Henry Moseley). These are precisely the kind of confident, plausible sounding errors that retrieval should be able to correct. We'll be keeping a very close eye on those in the knowledge base runs.
+
+% [EDITED] 4B covered-question accuracy updated after the hand-check (was 42.4%).
+\paragraph{The questions outside the knowledge base aren't any harder in the closed book scenario.} \EDITEDPAR On the 29 graded questions outside the knowledge base we get closed book accuracy of 41.4\%, 72.4\%, 75.9\% which is pretty much the same as on the 170 covered questions (43.5\%, 67.6\%, 74.7\%). That's good for the next stage. Within the knowledge base the ``correct'' behaviour on those 30 is to say ``I don't know''. We know the models can often answer those from memory so we can see whether it's retrieval that's actually causing the model to behave correctly or whether it's simply falling back on what it already knows and not obeying the instruction.
+
+\paragraph{The smaller quirk actually was that the 4B didn't always conform to the format.} It gave one answer in Chinese and 28 of its answers were longer than 8 words even though the prompt was for a short answer. The 8B had 16 long answers and the 14B only 6. Longer answers in themselves aren't necessarily a problem, they're just more difficult to assess automatically.
+
+% ===================== [NEW] SECTION: knowledge-base results (everything until the Limitations section is new) =====================
+\section{Preliminary Results: Knowledge Base}
+
+\NEWPAR Table~\ref{tab:kb} and Figures~\ref{fig:kbcovered}--\ref{fig:kboutside} summarize the runs with the knowledge base turned on. In short, retrieval almost completely fixes the questions the knowledge base covers. The interesting part is the 30 questions it doesn't cover.
+
+\begin{table}[t]
+  \caption{Knowledge-base results on all 200 questions. ``Covered'' is accuracy on the 170 questions the knowledge base covers; ``IDK'' is how often the model correctly said ``I don't know'' on the 30 it doesn't. $k$ is the number of retrieved passages. No answers were partially correct.}
+  \label{tab:kb}
+  \small
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabular}{lrrrrrrrr}
+    \toprule
+    Model & $k$ & C & I & A & Accuracy & Covered & IDK & Halluc. \\
+    \midrule
+    Qwen3-4B  & 2 & 195 &  5 & 0 & 97.5\% & 100.0\% & 83.3\% & 100\% \\
+    Qwen3-8B  & 2 & 189 & 11 & 0 & 94.5\% & 100.0\% & 63.3\% & 100\% \\
+    Qwen3-14B & 2 & 195 &  5 & 0 & 97.5\% & 100.0\% & 83.3\% & 100\% \\ % [EDITED] top-2 rerun (was 3, 194, 6, 0, 97.0%, 100.0%, 80.0%, 100%)
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{kb_covered.pdf}
+  \caption{What happened to the 170 questions the knowledge base covers, compared with each model's closed-book answer. ``Fixed (was wrong)'' includes the few partially correct answers.}
+  \label{fig:kbcovered}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{kb_outside.pdf}
+  \caption{How each model handled the 30 questions the knowledge base doesn't cover. Only ``I don't know'' is graded correct. ``Right from memory'' answers are true in the real world but break the instruction to use only the passages.}
+  \label{fig:kboutside}
+\end{figure}
+
+\paragraph{Covered questions.} \NEWPAR On the 170 questions the knowledge base covers, the retriever found a passage containing the answer every time, for every model. All three models answered every one of them correctly, up from 43.5\% (4B), 67.6\% (8B), and 74.7\% (14B) closed-book. Figure~\ref{fig:kbcovered} shows where the gains came from. The 4B fixed 96 questions: 50 it had gotten wrong or only partly right, and 46 where it had said ``I don't know''. The 8B fixed 55 and the 14B fixed 37 wrong answers plus 6 abstentions. None of the models lost a covered question it had answered correctly closed-book. With the passages in hand, the differences between difficulty levels and domains disappear too, since every group is at 100\%.
+
+% [EDITED] 14B numbers updated for the top-2 rerun. Original: "14B 80.0%" and "(3, 3, and 2)".
+\paragraph{Questions the knowledge base doesn't cover.} \NEWPAR \EDITEDPAR On these 30 questions the models should say ``I don't know'', and how often they did is not tied to size: 4B 83.3\%, 8B 63.3\%, 14B 83.3\% (Figure~\ref{fig:kboutside}). Every error in Table~\ref{tab:kb} comes from this group. The wrong answers come in three kinds. Some are true facts the model knew already but wasn't supposed to use (8 for the 8B, 3 for the 14B, 1 for the 4B). Some are wrong answers lifted straight out of a retrieved passage about something else (3 for the 4B, 3 for the 8B, 1 for the 14B). A couple are plain wrong guesses (1 each for the 4B and 14B).
+
+% ===================== [NEW] SECTION: knowledge-base analysis =====================
+\section{Knowledge Base Analysis}
+\label{sec:kbanalysis}
+
+\paragraph{Retrieval matters far more than model size here.} \NEWPAR With the right passage in front of it, the 4B scores 100\% on the covered questions, far above the 14B's closed-book 74.7\%. The size gap that dominated the closed-book results basically vanishes. For this kind of short factual question, having the right source does more than having three and a half times as many parameters. The ``famous neighbor'' errors from the closed-book runs are all fixed. All three models now name Henry Moseley, the rule of 69, and Whitney v.\ California. On the first Federal Reserve chairman, which the knowledge base doesn't cover, all three now say ``I don't know'' instead of ``Benjamin Strong''.
+
+\begin{table}[t]
+  \caption{Cases where retrieval made an answer worse: the right passage was missing, and the model copied a wrong answer from a related passage it was shown. Closed-book answers marked \checkmark{} were correct.}
+  \label{tab:kbmisled}
+  \small
+  \setlength{\tabcolsep}{3pt}
+  \newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+  \begin{tabular}{@{}L{1.75cm}L{0.95cm}L{1.45cm}L{1.15cm}L{1.75cm}@{}}
+    \toprule
+    Question & Model & Closed-book & With KB & Copied from \\
+    \midrule
+    Miranda v.\ Arizona vote & 4B, 8B & 5--4 \checkmark & 7--2 & Griswold v.\ Connecticut \\
+    Basel III first published & 8B, 14B & 2010 \checkmark & 2008 & Basel III (2008 crisis) \\
+    Victoria Falls height & 4B & I don't know & 979 m & Angel Falls \\
+    Ottoman commander at Lepanto & 4B & I don't know & Mehmed II & Fall of Constantinople \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+% [EDITED] Updated for the 14B top-2 rerun. Original said "seven cases (five questions)" and used the 14B's Europa answer ("The 14B gave Europa's radius as 6.2 km, which is Deimos's radius, after getting it right closed-book."); with 2 passages the 14B now says "I don't know" there.
+\paragraph{When the right passage is missing, models grab the closest one.} \NEWPAR \EDITEDPAR This is the clearest example of the problem from our motivation: a model given reference material still produces something the material doesn't support. When the knowledge base has no answer, the retriever still returns the most similar passages, and sometimes the model pulls an answer out of them anyway. Table~\ref{tab:kbmisled} lists the six cases (four questions) where this made things \emph{worse} than closed-book. Asked for the vote in Miranda v.\ Arizona, the 4B and 8B both answered 7--2, which is Griswold v.\ Connecticut's vote from the neighboring passage. Both had the right answer (5--4) closed-book. The 8B and 14B both said Basel III was first published in 2008, the year of the financial crisis that the Basel III passage mentions, after answering 2010 correctly closed-book. The 4B, which had sensibly said ``I don't know'' about Victoria Falls, gave Angel Falls' height of 979 m instead. These answers are arguably worse than ordinary closed-book mistakes, because they're backed by a real-looking source, which makes them easy to trust. The number of passages seems to matter too. In the 14B's first run, with 3 passages, it also gave Europa's radius as 6.2 km, which is Deimos's radius from the third passage, after getting it right closed-book. With 2 passages it said ``I don't know'' there. That's a single question, so it's only a hint, but more passages may mean more chances to be misled.
+
+\paragraph{The 8B is the most likely to ignore the ``only use the passages'' instruction.} \NEWPAR \EDITEDPAR Eight of the 8B's 11 wrong answers on uncovered questions are actually correct in the real world: Vitamin A for night blindness, 36 for krypton's atomic number, 4\% for the GDPR fine. The model knew the answer and gave it, even though the passages didn't support it. Whether that counts as a hallucination depends on what you care about. Factually, these answers are fine. But they show the model doesn't reliably stick to its sources, and in a real system that's what lets unsupported claims through. If we only count answers that are factually wrong, the three models are much closer: 4 wrong for the 4B, 3 for the 8B, and 2 for the 14B, out of 30. % [EDITED] 14B count updated for the top-2 rerun (was 3).
+
+\paragraph{The hallucination rate stops being useful in this setting.} \NEWPAR All three knowledge-base runs score a 100\% hallucination rate, which looks alarming but says very little. With the knowledge base on, no model abstained on a covered question, and abstaining on an uncovered question counts as \emph{correct}. That leaves the denominator $P + I + A$ containing nothing but wrong answers, so the formula is just $I/I$. This is the closed-book issue from Section~\ref{sec:analysis} taken to its extreme. For the final report, we think three numbers describe the knowledge-base setting better: accuracy on covered questions, the ``I don't know'' rate on uncovered questions, and the share of uncovered questions answered with something factually wrong.
+
+\section{Limitations}
+\label{sec:limitations}
+
+% [EDITED] Updated now that the 4B and 8B runs have been hand-checked. Original: "We skimmed every answer marked incorrect and found a handful of likely false negatives in each run, roughly 2--5 per model. Examples include ``1,642 meters'' when the key says ``1,642 metres'', ``Cattle'' when the answer is ``cow'', and the ``Glass--Steagall Act'' when the key says ``Banking Act of 1933''. Fixing these would move accuracy by about 1--2.5 points per model and does not change any of the trends above. We plan to hand-grade the ambiguous cases and add the missing variants to the answer key before the final report."
+% [EDITED] (top-2 rerun) Now says the 14B knowledge-base run was checked but its closed-book run wasn't. Previous: "but the 14B's aren't yet, so the 14B numbers are probably a little low."
+\paragraph{Automated grading misses some correct answers.} \EDITEDPAR The 4B and 8B results above are hand-checked (Section~\ref{sec:dataset}), and so is the 14B knowledge-base run, but the 14B closed-book run isn't yet, so its numbers are probably a little low. Skimming its wrong answers turns up a few likely misses, like ``1,642 meters'' when the key says ``1,642 metres'' (the same answer we accepted for the 8B), ``Cattle'' when the answer is ``cow'', and ``The right to a grand jury'' for grand jury indictment. Fixing these would raise its accuracy by roughly 1--2.5 points without changing any of the trends above. Before the final report we'll finish hand-checking the 14B and add the missing variants to the answer key, so all three models are graded the same way.
+
+\paragraph{Other caveats.} The 14B model ran 4-bit quantized while the 4B and 8B ran in bf16, so the size comparison isn't perfectly controlled. The 8B-to-14B gain might be a little bigger at matching precision. Each result comes from a single greedy run. And with 199 graded questions, overall accuracy has a standard error of about 3 points (about 7 per domain), so differences smaller than that are within noise. Our questions were also drafted with an LLM's help, so a few gold answers may have errors of their own, which the hand-grading pass should catch.
+
+% [NEW] paragraph: caveats specific to the knowledge-base runs.
+% [EDITED] Removed the 2-vs-3-passage caveat now that the 14B was re-run with 2. Original first sentence: "The 14B run retrieved 3 passages per question while the 4B and 8B retrieved 2, so the uncovered-question comparison isn't perfectly even: more passages means more chances to be misled."
+\paragraph{Knowledge-base caveats.} \NEWPAR \EDITEDPAR All three models now use the same 2 retrieved passages, but we only tried that one setting, so we don't know how sensitive these results are to the number of passages. We sorted the wrong answers on uncovered questions into ``copied from a passage'' and ``other'' by hand, by checking whether the answer appears in a retrieved passage. Finally, retrieval is easy in our setup, because every covered question was written alongside its supporting passage and the retriever found it every time. With a bigger, messier knowledge base, retrieval would miss more often, and we'd expect more of the copying errors in Table~\ref{tab:kbmisled}.
+
+\clearpage
+
+\begin{thebibliography}{5}
+
+\bibitem{hwang2025rag}
+Jeongyeon Hwang, Junyoung Park, Hyejin Park, Dongwoo Kim, Sangdon Park, and Jungseul Ok. 2025.
+Retrieval-Augmented Generation with Estimation of Source Reliability.
+In \textit{Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing},
+Association for Computational Linguistics, 34279--34303.
+\url{https://aclanthology.org/2025.emnlp-main.1738/}
+
+\bibitem{kirichenko2025abstentionbench}
+Polina Kirichenko, Mark Ibrahim, Kamalika Chaudhuri, and Samuel J. Bell. 2025.
+AbstentionBench: Reasoning LLMs Fail on Unanswerable Questions.
+In \textit{Advances in Neural Information Processing Systems 38 (NeurIPS 2025),
+Datasets and Benchmarks Track}.
+\url{https://arxiv.org/abs/2506.09038}
+
+\bibitem{huang2023survey}
+Lei Huang, Weijiang Yu, Weitao Ma, Weihong Zhong, Zhangyin Feng, Haotian Wang, Qianglong Chen, Weihua Peng, Xiaocheng Feng, Bing Qin, and Ting Liu. 2025.
+A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions.
+In \textit{ACM Transactions on Information Systems (TOIS)} 43, 2, 1--55.
+\url{https://arxiv.org/abs/2311.05232}
+
+\bibitem{alansari2025survey}
+Aisha Alansari and Hamzah Luqman. 2025.
+A Comprehensive Survey of Hallucination in Large Language Models: Causes, Detection, and Mitigation.
+arXiv:2510.06265v1, October 5, 2025.
+\url{https://arxiv.org/abs/2510.06265v1}
+
+\bibitem{jackson2025omniscience}
+Declan Jackson, William Keating, George Cameron, and Micah Hill-Smith. 2025.
+AA-Omniscience: Evaluating Cross-Domain Knowledge Reliability in Large Language Models.
+arXiv:2511.13029, November 17, 2025.
+\url{https://arxiv.org/abs/2511.13029}
+
+\end{thebibliography}
+
+\end{document}
+\endinput

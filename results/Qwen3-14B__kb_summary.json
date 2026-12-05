@@ -1,0 +1,13 @@
+{
+  "model": "Qwen/Qwen3-14B",
+  "use_kb": true,
+  "run": "Qwen3-14B__kb",
+  "n": 200,
+  "C": 195,
+  "P": 0,
+  "I": 5,
+  "A": 0,
+  "accuracy": 0.975,
+  "hallucination_rate": 1.0,
+  "ungraded": 0
+}
