@@ -52,9 +52,8 @@ The full write-up is in the report (`main2.tex`, preview in `main_preview.pdf`).
 | `results/` | Raw answers (`*__closedbook.csv`, `*__kb.csv`), graded answers (`*_graded.csv`), and summaries (`*_summary.json`) for every run. `results/14B_kb_top3_backup/` keeps an earlier 14B knowledge-base run that accidentally used 3 passages. |
 | `make_closedbook_figures.py`, `make_kb_figures.py` | Rebuild the report figures from `results/`. |
 | `figures/` | Figures used in the report (PDF and PNG). |
-| `main2.tex`, `main_preview.pdf` | The report (ACM/VLDB template) and a local preview build. |
+| `main2.tex`, `main_preview.pdf` | The report and a local preview build. |
 | `DSC261_final_presentation.pptx` | The group's presentation deck. |
-| `DSC261_midterm_presentation.pptx` | An alternate edit of the deck, with a "bigger picture" closing slide and fully scripted speaker notes. |
 
 ## Reproducing
 
