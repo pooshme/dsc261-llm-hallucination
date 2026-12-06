@@ -68,6 +68,5 @@ Setup we used: thinking mode off, greedy decoding, 64 new tokens max, TF-IDF ret
 ## Notes and limitations
 
 - The report uses the course's `pvldb.sty`, which isn't included here, so `main2.tex` won't compile on its own without it.
-- Grades are hand-checked for every run except the 14B closed-book run.
 - Retrieval is easy in this setup, because each covered question was written alongside its passage. A real knowledge base would be messier.
 - Each setting is a single greedy run. With about 200 questions, overall accuracy has a standard error of about 3 points.
