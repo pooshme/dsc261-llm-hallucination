@@ -47,8 +47,8 @@ The full write-up is in the report (`main2.tex`, preview in `main_preview.pdf`).
 | Path | What it is |
 |---|---|
 | `DSC261Project (1).ipynb` | The evaluation notebook (template). Set `MODEL_NAME` and `USE_KB` in the CONFIG cell. |
-| `DSC261Project_Qwen3-4B_run.ipynb`, `DSC261Project_Qwen3-4B_kb_run.ipynb` | Executed 4B runs (closed-book and knowledge base), with hand-check overrides in `MANUAL_GRADES`. |
-| `DSC261Project_8B.ipynb`, `DSC261Project_14B.ipynb` | Teammates' executed 8B and 14B notebooks. |
+| `DSC261Project_Qwen3-4B_run.ipynb`, `DSC261Project_Qwen3-4B_kb_run.ipynb` | Executed 4B runs (closed-book and knowledge base)|
+| `DSC261Project_8B.ipynb`, `DSC261Project_14B.ipynb` | Executed 8B and 14B notebooks. |
 | `results/` | Raw answers (`*__closedbook.csv`, `*__kb.csv`), graded answers (`*_graded.csv`), and summaries (`*_summary.json`) for every run. `results/14B_kb_top3_backup/` keeps an earlier 14B knowledge-base run that accidentally used 3 passages. |
 | `make_closedbook_figures.py`, `make_kb_figures.py` | Rebuild the report figures from `results/`. |
 | `figures/` | Figures used in the report (PDF and PNG). |
