@@ -1,6 +1,6 @@
 # AI on Hallucinogenics? LLM hallucination with and without a knowledge base
 
-DSC 261 group project (UC San Diego). We measure how often open-source language models make up answers, and whether giving them a knowledge base (retrieval-augmented generation, or RAG) actually fixes it.
+DSC 261 group 1 project (UC San Diego). We measure how often open-source language models make up answers, and whether giving them a knowledge base (retrieval-augmented generation, or RAG) actually fixes it.
 
 **Team:** Weston Chester, Jiyong Kim, Jake Silverman, Zuoyi Zhou, Timothy Yu, Lipeng Sheng
 
