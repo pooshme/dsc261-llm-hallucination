@@ -40,7 +40,7 @@ Main findings:
 - **Retrieval beats size when the right passage is there.** Every model answered all 170 covered questions correctly.
 - **When the passage is missing, retrieval can create hallucinations.** Models sometimes copy a wrong answer from a related passage, such as Griswold v. Connecticut's 7-2 vote given for Miranda v. Arizona.
 
-The full write-up is in the report (`main2.tex`, preview in `main_preview.pdf`).
+The full write-up is in the report (`DSC261FinalPaperGroup1`).
 
 ## Repository layout
 
@@ -63,9 +63,3 @@ The full write-up is in the report (`main2.tex`, preview in `main_preview.pdf`).
 4. Run `python make_closedbook_figures.py` and `python make_kb_figures.py` to regenerate the figures.
 
 Setup we used: thinking mode off, greedy decoding, 64 new tokens max, TF-IDF retrieval with the top 2 passages. The 4B and 8B ran in bf16; the 14B ran 4-bit quantized to fit in GPU memory.
-
-## Notes and limitations
-
-- The report uses the course's `pvldb.sty`, which isn't included here, so `main2.tex` won't compile on its own without it.
-- Retrieval is easy in this setup, because each covered question was written alongside its passage. A real knowledge base would be messier.
-- Each setting is a single greedy run. With about 200 questions, overall accuracy has a standard error of about 3 points.
