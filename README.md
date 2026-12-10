@@ -40,7 +40,7 @@ Main findings:
 - **Retrieval beats size when the right passage is there.** Every model answered all 170 covered questions correctly.
 - **When the passage is missing, retrieval can create hallucinations.** Models sometimes copy a wrong answer from a related passage, such as Griswold v. Connecticut's 7-2 vote given for Miranda v. Arizona.
 
-The full write-up is in the report (`DSC261FinalPaperGroup1`).
+The full write-up is in the report (`DSC261FinalPaperGroup1.pdf`).
 
 ## Repository layout
 
@@ -52,7 +52,7 @@ The full write-up is in the report (`DSC261FinalPaperGroup1`).
 | `results/` | Raw answers (`*__closedbook.csv`, `*__kb.csv`), graded answers (`*_graded.csv`), and summaries (`*_summary.json`) for every run. `results/14B_kb_top3_backup/` keeps an earlier 14B knowledge-base run that accidentally used 3 passages. |
 | `make_closedbook_figures.py`, `make_kb_figures.py` | Rebuild the report figures from `results/`. |
 | `figures/` | Figures used in the report (PDF and PNG). |
-| `DSC261FinalPaperGroup1` | The report and a local preview build. |
+| `DSC261FinalPaperGroup1.pdf` | The report and a local preview build. |
 | `DSC261_final_presentation.pptx` | The group's presentation deck. |
 
 ## Reproducing
